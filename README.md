@@ -11,6 +11,10 @@ maintained and stops at 2.7.1.
 npm install --save @kroo-web/ra-data-hal
 ```
 
+`react-admin` (`^2.9.1 || ^3.0.0`) is a peer dependency, so the package uses the
+copy your application already has instead of installing a second one. Install
+`react-admin` in your application if you have not already.
+
 ## Query parameters
 
 Pass a `queryParams` object in the params to send extra query parameters with a
