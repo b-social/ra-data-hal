@@ -1,6 +1,7 @@
 import { expect } from 'chai'
 
 import pkg from '../package.json'
+import lock from '../package-lock.json'
 
 describe('package.json', () => {
   it('does not ship react or react-dom as runtime dependencies', () => {
@@ -15,5 +16,9 @@ describe('package.json', () => {
     expect(pkg.peerDependencies).to.deep.equal({
       'react-admin': '^2.9.1 || ^3.0.0'
     })
+  })
+
+  it('has the same version in package.json and package-lock.json', () => {
+    expect(lock.version).to.equal(pkg.version)
   })
 })
